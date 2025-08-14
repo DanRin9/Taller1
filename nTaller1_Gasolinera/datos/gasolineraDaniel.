@@ -1,0 +1,13 @@
+tipo:Extra:7500:74.0
+tipo:Corriente:10000:100.0
+tipo:Premium:250000:25.0
+tipo:Plus:5000:50.0
+surtidor:Daniel:Extra:0.0:Corriente:0.0:Premium:0.0:Plus:0.0
+surtidor:Emilio:Extra:1.0:Corriente:0.0:Premium:0.0:Plus:0.0
+surtidor:Emilio:Extra:0.0:Corriente:0.0:Premium:0.0:Plus:0.0
+surtidor:Isabella:Extra:0.0:Corriente:0.0:Premium:0.0:Plus:0.0
+empleado:Juan david:0
+empleado:Isabella:0
+empleado:Daniel:0
+empleado:Manuel:0
+empleado:Emilio:7500
